@@ -1,0 +1,2372 @@
+{
+ "twk": [
+  {
+   "topik": "Nasionalisme",
+   "q": "Organisasi yang didirikan pada 20 Mei 1908 dan menjadi tonggak Kebangkitan Nasional adalah…",
+   "opts": [
+    "Sarekat Islam",
+    "Budi Utomo",
+    "Indische Partij",
+    "Perhimpunan Indonesia",
+    "Partai Nasional Indonesia"
+   ],
+   "a": 1,
+   "why": "Hari Kebangkitan Nasional diperingati setiap 20 Mei berdasarkan berdirinya Budi Utomo pada 1908."
+  },
+  {
+   "topik": "Nasionalisme",
+   "q": "Lagu Indonesia Raya pertama kali diperdengarkan pada…",
+   "opts": [
+    "Sidang pertama BPUPKI",
+    "Pembacaan teks Proklamasi",
+    "Kongres Pemuda II 28 Oktober 1928",
+    "Kongres Pemuda I 1926",
+    "Sidang PPKI 18 Agustus 1945"
+   ],
+   "a": 2,
+   "why": "W.R. Supratman memperdengarkan lagu tersebut secara instrumental pada Kongres Pemuda II."
+  },
+  {
+   "topik": "Nasionalisme",
+   "q": "Deklarasi Djuanda 13 Desember 1957 menegaskan bahwa…",
+   "opts": [
+    "Indonesia memiliki wilayah darat saja",
+    "Laut di antara pulau-pulau adalah bagian wilayah Indonesia",
+    "Wilayah laut Indonesia hanya 3 mil dari pantai",
+    "Indonesia berbentuk serikat",
+    "Batas wilayah ditentukan negara lain"
+   ],
+   "a": 1,
+   "why": "Deklarasi Djuanda menjadi dasar konsep negara kepulauan dan Wawasan Nusantara."
+  },
+  {
+   "topik": "Nasionalisme",
+   "q": "Jumlah bulu pada sayap burung Garuda Pancasila yang melambangkan tanggal proklamasi adalah…",
+   "opts": [
+    "8",
+    "17",
+    "19",
+    "45",
+    "5"
+   ],
+   "a": 1,
+   "why": "Sayap 17, ekor 8, pangkal ekor 19, leher 45, sehingga membentuk 17-8-19-45 (17 Agustus 1945)."
+  },
+  {
+   "topik": "Nasionalisme",
+   "q": "Seorang ASN diminta memilih cenderamata untuk tamu luar negeri. Sikap yang paling mencerminkan nasionalisme adalah…",
+   "opts": [
+    "Memilih barang impor mahal agar terlihat modern",
+    "Memilih kerajinan lokal berkualitas sesuai anggaran dan aturan pengadaan",
+    "Menyerahkan pemilihan sepenuhnya kepada penyedia tanpa seleksi",
+    "Memilih barang termurah tanpa mempertimbangkan kualitas",
+    "Membatalkan pemberian cenderamata"
+   ],
+   "a": 1,
+   "why": "Memilih produk lokal berkualitas mempromosikan budaya dan ekonomi dalam negeri, tetapi tetap taat aturan pengadaan."
+  },
+  {
+   "topik": "Nasionalisme",
+   "q": "Di grup pesan Anda beredar kabar tidak jelas yang memicu kebencian antarsuku. Sikap yang paling tepat adalah…",
+   "opts": [
+    "Meneruskan agar orang lain waspada",
+    "Mengabaikan sepenuhnya",
+    "Memeriksa kebenaran, tidak menyebarkan, dan melaporkan atau meluruskan bila terbukti hoaks",
+    "Membalas dengan ujaran serupa",
+    "Keluar dari grup tanpa berbuat apa pun"
+   ],
+   "a": 2,
+   "why": "Menyaring informasi dan meluruskan hoaks menjaga persatuan; meneruskan kabar yang belum jelas justru memperluas dampaknya."
+  },
+  {
+   "topik": "Nasionalisme",
+   "q": "Menurut Ernest Renan, bangsa terbentuk karena…",
+   "opts": [
+    "Persamaan ras",
+    "Persamaan agama",
+    "Kehendak bersama untuk hidup bersatu",
+    "Persamaan wilayah semata",
+    "Persamaan bahasa semata"
+   ],
+   "a": 2,
+   "why": "Renan menekankan kehendak bersama (le désir d’être ensemble) dan kesamaan sejarah, bukan faktor tunggal seperti ras atau agama."
+  },
+  {
+   "topik": "Nasionalisme",
+   "q": "Salah satu isi ikrar Sumpah Pemuda 1928 adalah…",
+   "opts": [
+    "Mengaku berbahasa satu, bahasa Indonesia",
+    "Menjunjung bahasa persatuan, bahasa Indonesia",
+    "Mendirikan negara federal",
+    "Membentuk BPUPKI",
+    "Menyusun UUD 1945"
+   ],
+   "a": 1,
+   "why": "Ikrar ketiga: menjunjung bahasa persatuan, bahasa Indonesia. Pilihan A keliru karena ikrar tersebut adalah menjunjung bahasa persatuan, bukan “berbahasa satu”."
+  },
+  {
+   "topik": "Integritas",
+   "q": "Seorang ASN bagian pengadaan menerima bingkisan mahal dari rekanan setelah kontrak selesai. Sikap yang paling tepat adalah…",
+   "opts": [
+    "Menyimpannya karena kontrak sudah selesai",
+    "Membaginya kepada rekan kantor",
+    "Menolak, atau bila terlanjur menerima melaporkannya sesuai ketentuan gratifikasi",
+    "Menerima asal tidak ada yang tahu",
+    "Menggunakannya untuk keperluan keluarga"
+   ],
+   "a": 2,
+   "why": "Pemberian terkait jabatan berpotensi gratifikasi. Pilihan terbaik: menolak atau melaporkan ke KPK dalam batas waktu."
+  },
+  {
+   "topik": "Integritas",
+   "q": "Penerima gratifikasi wajib melaporkannya kepada KPK paling lambat…",
+   "opts": [
+    "7 hari kalender",
+    "14 hari kerja",
+    "30 hari kerja",
+    "60 hari kerja",
+    "90 hari kalender"
+   ],
+   "a": 2,
+   "why": "Batas pelaporan gratifikasi adalah 30 hari kerja sejak diterima."
+  },
+  {
+   "topik": "Integritas",
+   "q": "Perilaku “menggunakan barang milik negara secara bertanggung jawab, efektif, dan efisien” termasuk nilai BerAKHLAK…",
+   "opts": [
+    "Adaptif",
+    "Harmonis",
+    "Kompeten",
+    "Akuntabel",
+    "Loyal"
+   ],
+   "a": 3,
+   "why": "Pengelolaan kewenangan dan barang milik negara secara bertanggung jawab merupakan perilaku utama nilai Akuntabel."
+  },
+  {
+   "topik": "Integritas",
+   "q": "Atasan meminta Anda memenangkan perusahaan milik kerabatnya dalam suatu tender. Sikap yang paling tepat adalah…",
+   "opts": [
+    "Menuruti agar hubungan kerja baik",
+    "Menolak dengan sopan, merujuk aturan pengadaan, dan melaporkan bila tekanan berlanjut",
+    "Menuruti, lalu menyembunyikan buktinya",
+    "Menyebarkan permintaan itu di media sosial",
+    "Mengundurkan diri tanpa melapor"
+   ],
+   "a": 1,
+   "why": "Menolak sambil berpegang pada aturan, lalu menempuh jalur pelaporan resmi, mencerminkan keteguhan moral tanpa tindakan sembrono."
+  },
+  {
+   "topik": "Integritas",
+   "q": "Rekan Anda sering datang terlambat dan meminta Anda menitipkan absen. Sikap yang paling tepat adalah…",
+   "opts": [
+    "Menuruti agar tidak ribut",
+    "Menolak titip absen, mengingatkan konsekuensi disiplin, dan melapor bila berulang",
+    "Menitipkan absen sekali saja",
+    "Mengancam akan membocorkan ke semua orang",
+    "Membiarkan karena bukan urusan Anda"
+   ],
+   "a": 1,
+   "why": "Titip absen adalah kecurangan. Menolak dan mengingatkan terlebih dulu, lalu melapor bila berulang, selaras dengan kejujuran dan disiplin."
+  },
+  {
+   "topik": "Integritas",
+   "q": "Secara etimologis, kata integritas berasal dari kata Latin *integer* yang berarti…",
+   "opts": [
+    "Cepat",
+    "Utuh",
+    "Kuat",
+    "Berani",
+    "Tertib"
+   ],
+   "a": 1,
+   "why": "Integer berarti utuh atau menyeluruh, yaitu kesatuan antara pikiran, perkataan, dan perbuatan."
+  },
+  {
+   "topik": "Integritas",
+   "q": "Kerabat meminta Anda mengubah data agar lolos penerima bantuan padahal tidak memenuhi syarat. Sikap yang paling tepat adalah…",
+   "opts": [
+    "Mengubah data sedikit saja",
+    "Menolak, menjelaskan aturan, dan menawarkan bantuan prosedural yang sah",
+    "Memberi tahu cara memalsukan dokumen",
+    "Meminta imbalan",
+    "Memproses lalu melaporkan setelah selesai"
+   ],
+   "a": 1,
+   "why": "Memanipulasi data melanggar aturan dan merugikan penerima yang berhak. Menolak sambil menawarkan jalur sah adalah sikap berintegritas."
+  },
+  {
+   "topik": "Integritas",
+   "q": "Menjelang pemilu, atasan meminta bawahan ikut mendukung kandidat tertentu. Sikap yang paling tepat adalah…",
+   "opts": [
+    "Mengikuti agar karier aman",
+    "Menolak dengan alasan netralitas ASN dan melapor ke pihak berwenang bila memaksa",
+    "Mendukung diam-diam",
+    "Menyebarkan pilihan politik atasan",
+    "Pura-pura sakit"
+   ],
+   "a": 1,
+   "why": "ASN wajib netral dan tidak terlibat politik praktis. Menolak serta menggunakan jalur resmi adalah langkah tepat."
+  },
+  {
+   "topik": "Bela negara",
+   "q": "Berikut yang **bukan** termasuk nilai dasar bela negara adalah…",
+   "opts": [
+    "Cinta tanah air",
+    "Sadar berbangsa dan bernegara",
+    "Setia pada Pancasila sebagai ideologi negara",
+    "Rela berkorban untuk bangsa dan negara",
+    "Fasih berbahasa asing"
+   ],
+   "a": 4,
+   "why": "Lima nilai dasar: cinta tanah air, sadar berbangsa dan bernegara, setia pada Pancasila, rela berkorban, dan kemampuan awal bela negara. Fasih berbahasa asing tidak termasuk."
+  },
+  {
+   "topik": "Bela negara",
+   "q": "Hak dan kewajiban warga negara dalam upaya pembelaan negara tercantum dalam…",
+   "opts": [
+    "Pasal 27 ayat (3) UUD 1945",
+    "Pasal 28 UUD 1945",
+    "Pasal 29 UUD 1945",
+    "Pasal 31 UUD 1945",
+    "Pasal 33 UUD 1945"
+   ],
+   "a": 0,
+   "why": "Pasal 27 ayat (3) menyatakan setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara."
+  },
+  {
+   "topik": "Bela negara",
+   "q": "Hari Bela Negara diperingati setiap tanggal…",
+   "opts": [
+    "20 Mei",
+    "28 Oktober",
+    "10 November",
+    "19 Desember",
+    "1 Juni"
+   ],
+   "a": 3,
+   "why": "Hari Bela Negara 19 Desember, mengenang pembentukan PDRI pada 19 Desember 1948."
+  },
+  {
+   "topik": "Bela negara",
+   "q": "Contoh bela negara nonmiliter yang paling tepat dilakukan seorang ASN pelayanan publik adalah…",
+   "opts": [
+    "Mengikuti pelatihan militer tanpa tugas",
+    "Melayani masyarakat dengan jujur, profesional, dan tidak diskriminatif",
+    "Menolak semua pekerjaan berisiko",
+    "Mencari keuntungan dari jabatan",
+    "Menghindari partisipasi di masyarakat"
+   ],
+   "a": 1,
+   "why": "Bela negara dapat dilakukan melalui pengabdian sesuai profesi; ASN melayani dengan jujur dan profesional."
+  },
+  {
+   "topik": "Bela negara",
+   "q": "Penyebaran paham yang bertentangan dengan Pancasila melalui media sosial termasuk ancaman…",
+   "opts": [
+    "Militer",
+    "Nonmiliter berdimensi ideologi",
+    "Alamiah",
+    "Murni ekonomi",
+    "Biologis"
+   ],
+   "a": 1,
+   "why": "Penyebaran paham yang bertentangan dengan ideologi negara merupakan ancaman nonmiliter berdimensi ideologi."
+  },
+  {
+   "topik": "Bela negara",
+   "q": "Sistem pertahanan negara Indonesia bersifat…",
+   "opts": [
+    "Semesta",
+    "Ofensif",
+    "Aliansi militer",
+    "Hanya profesional",
+    "Hanya sukarela"
+   ],
+   "a": 0,
+   "why": "Pasal 30 ayat (2): sistem pertahanan dan keamanan rakyat semesta yang melibatkan seluruh rakyat, wilayah, dan sumber daya nasional."
+  },
+  {
+   "topik": "Empat konsensus",
+   "q": "Lambang pohon beringin pada perisai Garuda Pancasila merupakan lambang sila…",
+   "opts": [
+    "Pertama",
+    "Kedua",
+    "Ketiga",
+    "Keempat",
+    "Kelima"
+   ],
+   "a": 2,
+   "why": "Pohon beringin melambangkan sila ketiga, Persatuan Indonesia."
+  },
+  {
+   "topik": "Empat konsensus",
+   "q": "Piagam Jakarta 22 Juni 1945 dirumuskan oleh…",
+   "opts": [
+    "PPKI",
+    "Panitia Sembilan",
+    "Panitia Delapan",
+    "Dokuritsu Junbi Cosakai tanpa panitia",
+    "KNIP"
+   ],
+   "a": 1,
+   "why": "Piagam Jakarta dirumuskan oleh Panitia Sembilan."
+  },
+  {
+   "topik": "Empat konsensus",
+   "q": "Tujuan negara dan dasar negara (Pancasila) tercantum dalam Pembukaan UUD 1945 alinea…",
+   "opts": [
+    "Pertama",
+    "Kedua",
+    "Ketiga",
+    "Keempat",
+    "Kelima"
+   ],
+   "a": 3,
+   "why": "Alinea keempat memuat tujuan negara serta dasar negara Pancasila."
+  },
+  {
+   "topik": "Empat konsensus",
+   "q": "Pasal 1 ayat (3) UUD 1945 menyatakan bahwa Indonesia adalah negara…",
+   "opts": [
+    "Federal",
+    "Hukum",
+    "Kekuasaan",
+    "Agama",
+    "Militer"
+   ],
+   "a": 1,
+   "why": "Pasal 1 ayat (3): Negara Indonesia adalah negara hukum."
+  },
+  {
+   "topik": "Empat konsensus",
+   "q": "Lembaga yang berwenang menguji undang-undang terhadap UUD 1945 adalah…",
+   "opts": [
+    "Mahkamah Agung",
+    "Mahkamah Konstitusi",
+    "Komisi Yudisial",
+    "DPR",
+    "BPK"
+   ],
+   "a": 1,
+   "why": "MK menguji UU terhadap UUD; MA menguji peraturan di bawah UU terhadap UU."
+  },
+  {
+   "topik": "Empat konsensus",
+   "q": "Menurut UUD 1945, pemilihan umum diselenggarakan setiap…",
+   "opts": [
+    "Tiga tahun",
+    "Empat tahun",
+    "Lima tahun",
+    "Enam tahun",
+    "Tujuh tahun"
+   ],
+   "a": 2,
+   "why": "Pasal 22E ayat (1): pemilu dilaksanakan setiap lima tahun sekali."
+  },
+  {
+   "topik": "Empat konsensus",
+   "q": "Urusan pemerintahan **absolut** yang menjadi kewenangan pemerintah pusat, **kecuali**…",
+   "opts": [
+    "Politik luar negeri",
+    "Pertahanan",
+    "Moneter dan fiskal nasional",
+    "Agama",
+    "Pengelolaan pasar daerah"
+   ],
+   "a": 4,
+   "why": "Enam urusan absolut: politik luar negeri, pertahanan, keamanan, yustisi, moneter dan fiskal nasional, dan agama. Pengelolaan pasar daerah termasuk urusan yang dapat diserahkan ke daerah."
+  },
+  {
+   "topik": "Empat konsensus",
+   "q": "Semboyan Bhinneka Tunggal Ika berasal dari kitab Sutasoma yang ditulis pada masa…",
+   "opts": [
+    "Sriwijaya",
+    "Majapahit",
+    "Mataram Kuno",
+    "Singasari",
+    "Kutai"
+   ],
+   "a": 1,
+   "why": "Kitab Sutasoma karya Mpu Tantular ditulis pada masa Majapahit."
+  },
+  {
+   "topik": "Empat konsensus",
+   "q": "Di lingkungan kantor beredar kabar yang menyudutkan satu suku tertentu. Sikap yang paling tepat adalah…",
+   "opts": [
+    "Ikut menyebarkan agar ramai",
+    "Meluruskan dengan fakta, tidak menyebarkan, dan mengajak rekan menjaga kerukunan",
+    "Mengabaikan karena bukan urusan Anda",
+    "Membalas dengan menyudutkan suku lain",
+    "Menghindari bergaul dengan suku tersebut"
+   ],
+   "a": 1,
+   "why": "Meluruskan dengan fakta dan menjaga kerukunan sejalan dengan nilai Bhinneka Tunggal Ika dan sila ketiga."
+  },
+  {
+   "topik": "Empat konsensus",
+   "q": "Urutan hierarki peraturan perundang-undangan yang benar dari tertinggi adalah…",
+   "opts": [
+    "UUD 1945, UU, Ketetapan MPR, PP, Perpres",
+    "UUD 1945, Ketetapan MPR, UU/Perppu, PP, Perpres",
+    "UU, UUD 1945, PP, Ketetapan MPR, Perpres",
+    "UUD 1945, PP, UU, Perpres, Ketetapan MPR",
+    "Ketetapan MPR, UUD 1945, UU, PP, Perpres"
+   ],
+   "a": 1,
+   "why": "Urutan: UUD NRI 1945, Ketetapan MPR, UU/Perppu, PP, Perpres, Perda Provinsi, Perda Kabupaten/Kota."
+  },
+  {
+   "topik": "Empat konsensus",
+   "q": "Anggaran pendidikan paling sedikit 20% dari APBN dan APBD diatur dalam…",
+   "opts": [
+    "Pasal 28 ayat (1)",
+    "Pasal 29 ayat (2)",
+    "Pasal 31 ayat (4)",
+    "Pasal 33 ayat (3)",
+    "Pasal 34 ayat (1)"
+   ],
+   "a": 2,
+   "why": "Pasal 31 ayat (4) mengatur alokasi minimal 20% anggaran pendidikan."
+  },
+  {
+   "topik": "Empat konsensus",
+   "q": "Amandemen UUD 1945 dilakukan pertama kali pada tahun…",
+   "opts": [
+    "1959",
+    "1998",
+    "1999",
+    "2002",
+    "2004"
+   ],
+   "a": 2,
+   "why": "Amandemen UUD 1945 dilakukan empat kali pada 1999, 2000, 2001, dan 2002."
+  },
+  {
+   "topik": "Bahasa Indonesia",
+   "q": "Penulisan huruf kapital yang benar terdapat pada kalimat…",
+   "opts": [
+    "Ia berangkat ke Palembang dengan Kereta Api.",
+    "Gubernur Sumatera Selatan meresmikan jembatan itu.",
+    "Dia lahir pada bulan agustus.",
+    "Kami membeli Sepeda Motor baru.",
+    "Kakak lulus dari universitas Sriwijaya tahun lalu."
+   ],
+   "a": 1,
+   "why": "Jabatan yang diikuti nama tempat ditulis dengan huruf kapital. Pilihan lain keliru: kereta api, bulan Agustus, sepeda motor huruf kecil; Universitas Sriwijaya memakai kapital."
+  },
+  {
+   "topik": "Bahasa Indonesia",
+   "q": "Penggunaan tanda baca yang tepat terdapat pada kalimat…",
+   "opts": [
+    "Ibu membeli apel, jeruk, dan mangga.",
+    "Ibu membeli, apel, jeruk, dan mangga.",
+    "Ibu, membeli apel jeruk dan mangga.",
+    "Ibu membeli apel jeruk, dan, mangga.",
+    "Ibu membeli apel; jeruk; dan mangga."
+   ],
+   "a": 0,
+   "why": "Koma dipakai untuk memisahkan rincian dan sebelum kata dan pada rincian terakhir; tidak dipakai setelah subjek atau sebelum objek."
+  },
+  {
+   "topik": "Bahasa Indonesia",
+   "q": "Kelompok kata yang semuanya baku adalah…",
+   "opts": [
+    "analisa, risiko, izin, apotek",
+    "analisis, resiko, izin, apotek",
+    "analisis, risiko, izin, apotek",
+    "analisis, risiko, ijin, apotik",
+    "analisa, resiko, ijin, apotik"
+   ],
+   "a": 2,
+   "why": "Bentuk baku: analisis, risiko, izin, apotek."
+  },
+  {
+   "topik": "Bahasa Indonesia",
+   "q": "Kalimat yang seluruh katanya baku adalah…",
+   "opts": [
+    "Ia mengubah jadwal praktik dokter.",
+    "Ia merubah jadual praktek dokter.",
+    "Ia mengubah jadual praktik dokter.",
+    "Ia merubah jadwal praktek dokter.",
+    "Ia mengubah jadwal praktek dokter."
+   ],
+   "a": 0,
+   "why": "Yang baku: mengubah, jadwal, praktik."
+  },
+  {
+   "topik": "Bahasa Indonesia",
+   "q": "Pasangan kata dasar dan bentuk berawalan me- yang benar adalah…",
+   "opts": [
+    "pilih – mempilih",
+    "tulis – menulis",
+    "sapu – mensapu",
+    "kirim – menkirim",
+    "cat – mencat"
+   ],
+   "a": 1,
+   "why": "Kata dasar tulis (t luluh) menjadi menulis. Bentuk yang benar lainnya: memilih, menyapu, mengirim, mengecat."
+  },
+  {
+   "topik": "Bahasa Indonesia",
+   "q": "Penulisan kata depan yang benar terdapat pada kalimat…",
+   "opts": [
+    "Buku itu diletakkan di atas meja.",
+    "Ia tinggal dirumah nenek.",
+    "Ia di tugaskan ke Jambi.",
+    "Mereka pergi kepasar.",
+    "Ia berasal di Palembang."
+   ],
+   "a": 0,
+   "why": "Di atas ditulis terpisah; ditugaskan serangkai; di rumah dan ke pasar terpisah; berasal dari, bukan berasal di."
+  },
+  {
+   "topik": "Bahasa Indonesia",
+   "q": "Kalimat efektif terdapat pada…",
+   "opts": [
+    "Dalam rapat itu membahas anggaran tahunan.",
+    "Rapat itu membahas anggaran tahunan.",
+    "Di dalam rapat itu yang membahas anggaran tahunan.",
+    "Rapat itu, di dalamnya membahas anggaran tahunan.",
+    "Dalam rapat itu, membahaslah anggaran tahunan."
+   ],
+   "a": 1,
+   "why": "Hanya B memiliki subjek jelas (rapat), predikat (membahas), dan objek (anggaran tahunan)."
+  },
+  {
+   "topik": "Bahasa Indonesia",
+   "q": "Kalimat yang efektif adalah…",
+   "opts": [
+    "Mereka saling tolong-menolong dalam bencana.",
+    "Dia maju ke depan untuk menerima piala.",
+    "Hadirin dimohon berdiri.",
+    "Kita harus kerja sama untuk saling membantu satu sama lain.",
+    "Ia sangat senang sekali."
+   ],
+   "a": 2,
+   "why": "A, B, D, dan E mengandung pleonasme (saling…tolong-menolong, maju ke depan, saling…satu sama lain, sangat…sekali)."
+  },
+  {
+   "topik": "Bahasa Indonesia",
+   "q": "Kalimat dengan struktur paralel adalah…",
+   "opts": [
+    "Tugas pegawai ialah melayani, mengayomi, dan pembinaan masyarakat.",
+    "Tugas pegawai ialah melayani, mengayomi, dan membina masyarakat.",
+    "Tugas pegawai ialah melayani, pengayoman, dan membina masyarakat.",
+    "Tugas pegawai ialah pelayanan, mengayomi, dan membina masyarakat.",
+    "Tugas pegawai ialah melayani, mengayomi, dan untuk pembinaan masyarakat."
+   ],
+   "a": 1,
+   "why": "Ketiga unsur rincian harus berbentuk verbal: melayani, mengayomi, membina."
+  },
+  {
+   "topik": "Bahasa Indonesia",
+   "q": "Bacalah paragraf berikut. “Sampah plastik menjadi ancaman serius bagi lingkungan perairan. Plastik membutuhkan ratusan tahun untuk terurai. Selama itu, serpihannya termakan biota laut dan masuk ke rantai makanan. Oleh karena itu, pengurangan penggunaan plastik sekali pakai perlu digalakkan.” Ide pokok paragraf tersebut adalah…",
+   "opts": [
+    "Plastik sulit terurai",
+    "Biota laut memakan plastik",
+    "Sampah plastik menjadi ancaman serius bagi lingkungan perairan",
+    "Plastik sekali pakai perlu dikurangi",
+    "Rantai makanan terganggu"
+   ],
+   "a": 2,
+   "why": "Kalimat pertama bersifat umum dan dijelaskan oleh kalimat berikutnya (paragraf deduktif)."
+  },
+  {
+   "topik": "Bahasa Indonesia",
+   "q": "(1) Membaca buku melatih konsentrasi. (2) Aktivitas ini juga memperkaya kosakata. (3) Harga buku di toko daring sering berubah setiap hari. (4) Pembaca rutin cenderung lebih mudah memahami teks panjang. (5) Karena itu, kebiasaan membaca perlu dibangun sejak usia sekolah. Kalimat yang tidak padu dengan paragraf adalah kalimat nomor…",
+   "opts": [
+    "(1)",
+    "(2)",
+    "(3)",
+    "(4)",
+    "(5)"
+   ],
+   "a": 2,
+   "why": "Kalimat (3) membahas harga buku, sedangkan paragraf membahas manfaat kebiasaan membaca."
+  },
+  {
+   "topik": "Bahasa Indonesia",
+   "q": "(1) Karena itu, pemerintah mengimbau warga menghemat air. (2) Musim kemarau tahun ini diperkirakan lebih panjang. (3) Akibatnya, debit air di beberapa waduk menurun. (4) Kondisi ini dapat mengganggu pasokan air bersih. Urutan yang tepat agar menjadi paragraf padu adalah…",
+   "opts": [
+    "2 – 3 – 4 – 1",
+    "3 – 2 – 4 – 1",
+    "2 – 4 – 3 – 1",
+    "4 – 3 – 2 – 1",
+    "1 – 2 – 3 – 4"
+   ],
+   "a": 0,
+   "why": "Kalimat (2) menjadi pengantar; (3) akibatnya; (4) kondisi ini merujuk pada penurunan debit; (1) kesimpulan dengan “Karena itu”."
+  },
+  {
+   "topik": "Bahasa Indonesia",
+   "q": "Ia sudah belajar sungguh-sungguh. ………, ia belum lulus ujian. Kata penghubung antarkalimat yang tepat untuk melengkapi adalah…",
+   "opts": [
+    "Oleh karena itu",
+    "Selain itu",
+    "Namun",
+    "Jadi",
+    "Misalnya"
+   ],
+   "a": 2,
+   "why": "Hubungan antara dua kalimat adalah pertentangan, sehingga “Namun” tepat."
+  },
+  {
+   "topik": "Bahasa Indonesia",
+   "q": "Kalimat berikut yang merupakan **fakta** adalah…",
+   "opts": [
+    "Pembangunan jalan tol itu seharusnya lebih cepat.",
+    "Wilayah itu adalah daerah terindah di Sumatera.",
+    "Pemerintah menetapkan upah minimum provinsi setiap tahun.",
+    "Kebijakan tersebut kurang bijaksana.",
+    "Sebaiknya warga lebih peduli."
+   ],
+   "a": 2,
+   "why": "Fakta dapat dibuktikan; kata seharusnya, terindah, kurang bijaksana, dan sebaiknya menandai opini."
+  },
+  {
+   "topik": "Bahasa Indonesia",
+   "q": "Bacalah paragraf berikut. “Jumlah pengguna layanan pemerintah berbasis daring meningkat setiap tahun. Peningkatan ini memangkas waktu antre dan biaya perjalanan warga. Namun, sebagian warga di daerah terpencil masih sulit mengakses jaringan internet.” Simpulan yang tepat adalah…",
+   "opts": [
+    "Layanan daring tidak bermanfaat",
+    "Layanan daring bermanfaat bagi warga, tetapi pemerataan akses internet masih menjadi kendala",
+    "Semua warga sudah dapat memakai layanan daring",
+    "Warga daerah terpencil tidak membutuhkan layanan daring",
+    "Biaya perjalanan warga meningkat"
+   ],
+   "a": 1,
+   "why": "Simpulan merangkum dua sisi: manfaat layanan daring dan kendala akses di daerah terpencil."
+  },
+  {
+   "topik": "Bahasa Indonesia",
+   "q": "Keberhasilan proyek itu sangat bergantung ………… kerja sama seluruh tim. Kata depan yang tepat untuk melengkapi adalah…",
+   "opts": [
+    "pada",
+    "dengan",
+    "terhadap",
+    "oleh",
+    "akan"
+   ],
+   "a": 0,
+   "why": "Pasangan baku: bergantung pada."
+  }
+ ],
+ "tiu": [
+  {
+   "topik": "Berhitung (perkiraan)",
+   "q": "Hasil yang paling mendekati dari operasi (179 × 51) ÷ 90 adalah…",
+   "opts": [
+    "80",
+    "90",
+    "100",
+    "110",
+    "120"
+   ],
+   "a": 2,
+   "why": [
+    "**Proses:** 179 ≈ 180; 180 ÷ 90 = 2; 2 × 51 = 102 → paling dekat dengan 100. Eksak: 9.129 ÷ 90 = 101,43.",
+    "**Cara cepat:** bulatkan 179 ke 180 agar habis dibagi 90 → hitung 2 × 51 dalam 5 detik."
+   ]
+  },
+  {
+   "topik": "Berhitung (akar)",
+   "q": "Hasil dari √8 + √2 adalah… (opsi D dan E pada gambar terpotong; dilengkapi di sini)",
+   "opts": [
+    "√10",
+    "√12",
+    "√18",
+    "√32",
+    "√50"
+   ],
+   "a": 2,
+   "why": [
+    "**Proses:** √8 = 2√2; 2√2 + √2 = 3√2 = √(9 × 2) = √18.",
+    "**Cara cepat:** √8 + √2 ≈ 2,83 + 1,41 = 4,24; √18 ≈ 4,24. **Jangan** menjumlahkan isi akar (√10 ≈ 3,16 salah)."
+   ]
+  },
+  {
+   "topik": "Berhitung (pecahan)",
+   "q": "Hasil dari 3/4 + 5/6 − 1/3 adalah…",
+   "opts": [
+    "1",
+    "5/4",
+    "4/3",
+    "3/2",
+    "7/6"
+   ],
+   "a": 1,
+   "why": [
+    "**Proses:** KPK 12 → 9/12 + 10/12 − 4/12 = 15/12 = 5/4.",
+    "**Cara cepat:** 0,75 + 0,833 − 0,333 = 1,25 = 5/4."
+   ]
+  },
+  {
+   "topik": "Berhitung (persen)",
+   "q": "Hasil dari 25% × 480 + 37,5% × 160 adalah…",
+   "opts": [
+    "160",
+    "170",
+    "180",
+    "190",
+    "200"
+   ],
+   "a": 2,
+   "why": [
+    "**Proses:** 25% × 480 = 120; 37,5% × 160 = 3/8 × 160 = 60; jumlah 180.",
+    "**Cara cepat:** 25% = 1/4, 37,5% = 3/8; 480 ÷ 4 = 120 dan 160 ÷ 8 × 3 = 60."
+   ]
+  },
+  {
+   "topik": "Berhitung (trik)",
+   "q": "Hasil dari 48 × 25 + 36 × 25 adalah…",
+   "opts": [
+    "1.900",
+    "2.000",
+    "2.100",
+    "2.200",
+    "2.400"
+   ],
+   "a": 2,
+   "why": [
+    "**Proses:** 48 × 25 = 1.200; 36 × 25 = 900; jumlah 2.100.",
+    "**Cara cepat:** (48 + 36) × 25 = 84 × 25 = 8.400 ÷ 4 = **2.100** (faktor sekutu 25 dikeluarkan)."
+   ]
+  },
+  {
+   "topik": "Berhitung (trik)",
+   "q": "Hasil dari 98 × 97 adalah…",
+   "opts": [
+    "9.406",
+    "9.506",
+    "9.606",
+    "9.516",
+    "9.306"
+   ],
+   "a": 1,
+   "why": [
+    "**Proses:** (100 − 2)(100 − 3) = 10.000 − 500 + 6 = 9.506.",
+    "**Cara cepat:** 98 − 3 = 95 | 2 × 3 = 06 → **9.506**. Uji akhiran: 8 × 7 = 56 → berakhir 6 ✓."
+   ]
+  },
+  {
+   "topik": "Berhitung (akar)",
+   "q": "Hasil dari (√50 − √18) × √2 adalah…",
+   "opts": [
+    "2",
+    "4",
+    "6",
+    "8",
+    "10"
+   ],
+   "a": 1,
+   "why": [
+    "**Proses:** √50 = 5√2; √18 = 3√2; selisih 2√2; 2√2 × √2 = 2 × 2 = 4.",
+    "**Cara cepat:** distribusikan √2: √100 − √36 = 10 − 6 = **4**."
+   ]
+  },
+  {
+   "topik": "Berhitung (perkiraan)",
+   "q": "Hasil yang paling mendekati dari 4,98 × 20,1 ÷ 5 adalah…",
+   "opts": [
+    "16",
+    "18",
+    "20",
+    "22",
+    "24"
+   ],
+   "a": 2,
+   "why": [
+    "**Proses:** 4,98 ≈ 5; 20,1 ≈ 20; 5 × 20 ÷ 5 = 20. Eksak 20,02.",
+    "**Cara cepat:** angka 5 di pembilang dan penyebut saling hapus → tinggal 20,1 ≈ 20."
+   ]
+  },
+  {
+   "topik": "Berhitung (akar)",
+   "q": "Bentuk sederhana dari 2 ÷ (√5 − √3) adalah…",
+   "opts": [
+    "√8",
+    "√5 + √3",
+    "√15",
+    "2",
+    "√5 − √3"
+   ],
+   "a": 1,
+   "why": [
+    "**Proses:** kalikan sekawan: 2(√5 + √3) ÷ (5 − 3) = (√5 + √3).",
+    "**Cara cepat:** penyebut hasil sekawan = 5 − 3 = 2, sama dengan pembilang → langsung (√5 + √3)."
+   ]
+  },
+  {
+   "topik": "Berhitung (KPK)",
+   "q": "KPK dari 12, 18, dan 30 adalah…",
+   "opts": [
+    "90",
+    "120",
+    "180",
+    "360",
+    "540"
+   ],
+   "a": 2,
+   "why": [
+    "**Proses:** 12 = 2² × 3; 18 = 2 × 3²; 30 = 2 × 3 × 5 → ambil pangkat terbesar: 2² × 3² × 5 = 180.",
+    "**Cara cepat:** coba kelipatan 30: 30, 60, 90, 120, 150, **180** (habis dibagi 12 dan 18)."
+   ]
+  },
+  {
+   "topik": "Deret",
+   "q": "3, 7, 15, 31, 63, …",
+   "opts": [
+    "125",
+    "126",
+    "127",
+    "128",
+    "129"
+   ],
+   "a": 2,
+   "why": [
+    "**Proses:** selisih 4, 8, 16, 32 → berikut 64 → 63 + 64 = 127. Atau × 2 + 1 tiap suku.",
+    "**Cara cepat:** deret 2ⁿ − 1 (4 − 1, 8 − 1, 16 − 1…) → 2⁷ − 1 = **127**."
+   ]
+  },
+  {
+   "topik": "Deret",
+   "q": "2, 6, 12, 20, 30, 42, …",
+   "opts": [
+    "54",
+    "56",
+    "58",
+    "60",
+    "62"
+   ],
+   "a": 1,
+   "why": [
+    "**Proses:** selisih 4, 6, 8, 10, 12 → berikut 14 → 42 + 14 = 56.",
+    "**Cara cepat:** suku n = n(n + 1): 7 × 8 = **56**."
+   ]
+  },
+  {
+   "topik": "Deret",
+   "q": "5, 6, 8, 12, 20, 36, …",
+   "opts": [
+    "52",
+    "60",
+    "64",
+    "68",
+    "72"
+   ],
+   "a": 3,
+   "why": [
+    "**Proses:** selisih 1, 2, 4, 8, 16 → berikut 32 → 36 + 32 = 68.",
+    "**Cara cepat:** deret 4 + 2ⁿ: 4 + 1, 4 + 2, 4 + 4 … → 4 + 64 = **68**."
+   ]
+  },
+  {
+   "topik": "Deret",
+   "q": "2, 4, 3, 6, 5, 10, 9, …",
+   "opts": [
+    "14",
+    "16",
+    "18",
+    "20",
+    "22"
+   ],
+   "a": 2,
+   "why": [
+    "**Proses:** pola berselang-seling × 2 lalu − 1: 2→4 (× 2), 4→3 (− 1), 3→6, 6→5, 5→10, 10→9, berikut 9 × 2 = 18.",
+    "**Cara cepat:** lihat suku ganjil 2, 3, 5, 9 (selisih berlipat) dan suku genap 4, 6, 10, 18 → **18**."
+   ]
+  },
+  {
+   "topik": "Deret",
+   "q": "2, 10, 4, 20, 6, 30, …  Suku ke-7 adalah…",
+   "opts": [
+    "7",
+    "8",
+    "9",
+    "12",
+    "40"
+   ],
+   "a": 1,
+   "why": [
+    "**Proses:** suku ganjil 2, 4, 6 → suku ke-7 = 8; suku genap 10, 20, 30 → suku ke-8 = 40.",
+    "**Cara cepat:** pisahkan posisi ganjil dan genap; soal bertanya suku **ke-7**, yaitu 8."
+   ]
+  },
+  {
+   "topik": "Deret",
+   "q": "1, 2, 6, 24, 120, …",
+   "opts": [
+    "240",
+    "480",
+    "600",
+    "720",
+    "840"
+   ],
+   "a": 3,
+   "why": [
+    "**Proses:** pengali 2, 3, 4, 5 → berikut × 6 → 120 × 6 = 720 (faktorial: 1!, 2!, 3!…).",
+    "**Cara cepat:** 6! = 720."
+   ]
+  },
+  {
+   "topik": "Deret tabel (referensi Anda)",
+   "q": "Perhatikan Tabel 1 pada Bab 4.4 (Kolom A: 5, 7, 9, X, 13 ; Kolom B: 21, 45, 77, 117, 165). Nilai X adalah…",
+   "opts": [
+    "11",
+    "12",
+    "14",
+    "15",
+    "17"
+   ],
+   "a": 0,
+   "why": [
+    "**Proses:** B = A² − 4 (5² − 4 = 21; 7² − 4 = 45; …). Untuk B = 117: A² = 121 → A = 11. Kolom A juga beda tetap 2 → 5, 7, 9, 11, 13 ✓.",
+    "**Cara cepat:** kolom A beda tetap 2 → X = **11** langsung."
+   ]
+  },
+  {
+   "topik": "Deret tabel (referensi Anda)",
+   "q": "Perhatikan Tabel 2 pada Bab 4.4 (Kolom A: 2, 3, 5, 8, 13 ; Kolom B: 5, 9, 17, 33, X). Nilai X adalah…",
+   "opts": [
+    "42",
+    "55",
+    "60",
+    "63",
+    "65"
+   ],
+   "a": 4,
+   "why": [
+    "**Proses:** rumus linear B = 4A − 3 gagal pada baris A = 8 (29 ≠ 33). Kolom B sendiri memiliki selisih 4, 8, 16 → berikut 32 → 33 + 32 = 65.",
+    "**Cara cepat:** abaikan kolom A (pengecoh Fibonacci), hitung selisih kolom B: **+4, +8, +16, +32** → 65."
+   ]
+  },
+  {
+   "topik": "Deret tabel",
+   "q": "Kolom A: 2, 4, 6, 8 ; Kolom B: 6, 20, 42, X. Nilai X adalah…",
+   "opts": [
+    "56",
+    "64",
+    "72",
+    "80",
+    "90"
+   ],
+   "a": 2,
+   "why": [
+    "**Proses:** B = A(A + 1): 2 × 3 = 6; 4 × 5 = 20; 6 × 7 = 42 → 8 × 9 = 72.",
+    "**Cara cepat:** selisih B 14, 22 → selisih kedua 8 tetap → kuadrat; bandingkan dengan A²: 6 = 4 + 2, 20 = 16 + 4, 42 = 36 + 6 → B = A² + A."
+   ]
+  },
+  {
+   "topik": "Perbandingan kuantitatif",
+   "q": "P = 2/3 dan Q = 3/4. Hubungan P dan Q adalah…",
+   "opts": [
+    "P > Q",
+    "P < Q",
+    "P = Q",
+    "Hubungan P dan Q tidak dapat ditentukan"
+   ],
+   "a": 1,
+   "why": [
+    "**Proses:** kali silang 2 × 4 = 8 dan 3 × 3 = 9 → 3/4 lebih besar, jadi P < Q.",
+    "**Cara cepat:** 0,667 vs 0,75."
+   ]
+  },
+  {
+   "topik": "Perbandingan kuantitatif",
+   "q": "x > 0. P = x/2 dan Q = x/3. Hubungan P dan Q adalah…",
+   "opts": [
+    "P > Q",
+    "P < Q",
+    "P = Q",
+    "Hubungan P dan Q tidak dapat ditentukan"
+   ],
+   "a": 0,
+   "why": [
+    "**Proses:** x positif; 1/2 > 1/3, sehingga x/2 > x/3.",
+    "**Cara cepat:** uji x = 6 → P = 3, Q = 2."
+   ]
+  },
+  {
+   "topik": "Perbandingan kuantitatif",
+   "q": "x adalah bilangan positif. P = x² dan Q = x. Hubungan P dan Q adalah…",
+   "opts": [
+    "P > Q",
+    "P < Q",
+    "P = Q",
+    "Hubungan P dan Q tidak dapat ditentukan"
+   ],
+   "a": 3,
+   "why": [
+    "**Proses:** x = 0,5 → P = 0,25 < Q = 0,5 ; x = 2 → P = 4 > Q = 2 ; dua nilai uji memberi hasil berbeda.",
+    "**Cara cepat:** uji x = 0,5 dan x = 2 (satu pecahan, satu bilangan besar)."
+   ]
+  },
+  {
+   "topik": "Perbandingan kuantitatif",
+   "q": "P = 2¹⁰ dan Q = 10³. Hubungan P dan Q adalah…",
+   "opts": [
+    "P > Q",
+    "P < Q",
+    "P = Q",
+    "Hubungan P dan Q tidak dapat ditentukan"
+   ],
+   "a": 0,
+   "why": [
+    "**Proses:** 2¹⁰ = 1.024 dan 10³ = 1.000.",
+    "**Cara cepat:** hafal 2¹⁰ = 1.024."
+   ]
+  },
+  {
+   "topik": "Perbandingan kuantitatif (tiga data)",
+   "q": "P = 0,25 ; Q = 1/5 ; R = 22%. Urutan dari terbesar ke terkecil adalah…",
+   "opts": [
+    "P > R > Q",
+    "P > Q > R",
+    "R > P > Q",
+    "Q > P > R",
+    "R > Q > P"
+   ],
+   "a": 0,
+   "why": [
+    "**Proses:** ubah ke desimal: P = 0,25 ; Q = 0,20 ; R = 0,22 → P > R > Q.",
+    "**Cara cepat:** ubah semua ke persen: 25%, 20%, 22%."
+   ]
+  },
+  {
+   "topik": "Soal cerita (usia)",
+   "q": "Usia ayah 4 kali usia anak. Lima tahun lagi jumlah usia mereka 60 tahun. Usia anak sekarang adalah…",
+   "opts": [
+    "8",
+    "10",
+    "12",
+    "15",
+    "16"
+   ],
+   "a": 1,
+   "why": [
+    "**Proses:** (x + 5) + (4x + 5) = 60 → 5x = 50 → x = 10.",
+    "**Cara cepat:** jumlah sekarang = 60 − 10 = 50 = 5x → x = 10."
+   ]
+  },
+  {
+   "topik": "Soal cerita (pekerjaan)",
+   "q": "A menyelesaikan pekerjaan dalam 6 jam, B dalam 12 jam, dan C dalam 4 jam. Jika bekerja bersama, pekerjaan selesai dalam… jam.",
+   "opts": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "a": 1,
+   "why": [
+    "**Proses:** laju = 1/6 + 1/12 + 1/4 = 2/12 + 1/12 + 3/12 = 1/2 per jam → 2 jam.",
+    "**Cara cepat:** KPK = 12; kontribusi per 12 jam: 2 + 1 + 3 = 6 pekerjaan → 1 pekerjaan butuh 2 jam."
+   ]
+  },
+  {
+   "topik": "Soal cerita (kecepatan)",
+   "q": "Seorang pengendara pergi dengan kecepatan 60 km/jam dan pulang melalui rute sama dengan kecepatan 40 km/jam. Kecepatan rata-rata seluruh perjalanan adalah… km/jam.",
+   "opts": [
+    "45",
+    "48",
+    "50",
+    "52",
+    "55"
+   ],
+   "a": 1,
+   "why": [
+    "**Proses:** jarak sama d → waktu = d/60 + d/40 = 5d/120 ; total jarak 2d ; kecepatan = 2d ÷ (5d/120) = 48.",
+    "**Cara cepat:** 2 × 60 × 40 ÷ (60 + 40) = 4.800 ÷ 100 = **48**."
+   ]
+  },
+  {
+   "topik": "Soal cerita (diskon)",
+   "q": "Sebuah barang seharga Rp200.000 mendapat diskon 20% lalu diskon tambahan 10%. Harga akhir adalah…",
+   "opts": [
+    "Rp140.000",
+    "Rp144.000",
+    "Rp150.000",
+    "Rp160.000",
+    "Rp170.000"
+   ],
+   "a": 1,
+   "why": [
+    "**Proses:** 200.000 × 0,8 = 160.000; 160.000 × 0,9 = 144.000.",
+    "**Cara cepat:** faktor 0,8 × 0,9 = 0,72 → 200.000 × 0,72 = 144.000."
+   ]
+  },
+  {
+   "topik": "Soal cerita (persamaan)",
+   "q": "Harga 2 pensil dan 3 buku Rp19.000, sedangkan 3 pensil dan 2 buku Rp16.000. Harga 1 pensil dan 1 buku adalah…",
+   "opts": [
+    "Rp6.000",
+    "Rp6.500",
+    "Rp7.000",
+    "Rp7.500",
+    "Rp8.000"
+   ],
+   "a": 2,
+   "why": [
+    "**Proses:** eliminasi → pensil 2.000, buku 5.000 → jumlah 7.000.",
+    "**Cara cepat:** jumlahkan persamaan: 5 pensil + 5 buku = 35.000 → 1 pensil + 1 buku = 7.000."
+   ]
+  },
+  {
+   "topik": "Soal cerita (himpunan)",
+   "q": "Dari 40 siswa, 25 menyukai matematika, 20 menyukai fisika, dan 8 menyukai keduanya. Banyak siswa yang tidak menyukai keduanya adalah…",
+   "opts": [
+    "0",
+    "2",
+    "3",
+    "5",
+    "8"
+   ],
+   "a": 2,
+   "why": [
+    "**Proses:** 25 + 20 − 8 = 37 menyukai salah satu atau keduanya; 40 − 37 = 3.",
+    "**Cara cepat:** hanya matematika 17, hanya fisika 12, keduanya 8 → 37 → sisa 3."
+   ]
+  },
+  {
+   "topik": "Soal cerita (campuran)",
+   "q": "Sebanyak 20 liter larutan alkohol 30% dicampur dengan 10 liter larutan alkohol 60%. Kadar alkohol campuran adalah…",
+   "opts": [
+    "35%",
+    "38%",
+    "40%",
+    "45%",
+    "50%"
+   ],
+   "a": 2,
+   "why": [
+    "**Proses:** alkohol 6 + 6 = 12 liter dalam 30 liter → 40%.",
+    "**Cara cepat:** rata-rata berbobot; titik campuran berjarak 1/3 dari 30% ke 60% → 40%."
+   ]
+  },
+  {
+   "topik": "Silogisme",
+   "q": "Semua dokter adalah sarjana. Sebagian sarjana adalah dermawan. Kesimpulan yang pasti benar adalah…",
+   "opts": [
+    "Semua dokter adalah dermawan",
+    "Sebagian dokter adalah dermawan",
+    "Sebagian dermawan adalah dokter",
+    "Sebagian dermawan bukan dokter",
+    "Tidak ada kesimpulan yang pasti benar"
+   ],
+   "a": 4,
+   "why": [
+    "**Proses:** dokter berada di dalam sarjana; dermawan beririsan dengan sarjana, tetapi irisan itu bisa di luar atau di dalam kelompok dokter. Tidak ada hubungan pasti antara dokter dan dermawan.",
+    "**Cara cepat:** premis kedua “sebagian” dan hubungan lewat B yang berbeda → tidak ada kesimpulan pasti."
+   ]
+  },
+  {
+   "topik": "Silogisme bersyarat",
+   "q": "Jika hujan turun, jalan basah. Ternyata jalan tidak basah. Kesimpulannya…",
+   "opts": [
+    "Hujan turun deras",
+    "Hari ini tidak hujan",
+    "Jalan tidak mungkin basah di waktu lain",
+    "Hujan turun sebagian",
+    "Tidak ada kesimpulan"
+   ],
+   "a": 1,
+   "why": [
+    "**Proses:** modus tollens: P → Q dan Q salah → P salah.",
+    "**Cara cepat:** kontraposisi: jika jalan tidak basah, maka tidak hujan."
+   ]
+  },
+  {
+   "topik": "Silogisme",
+   "q": "Semua pegawai ASN wajib menjaga netralitas. Tidak ada tamu yang wajib menjaga netralitas. Kesimpulan yang pasti benar adalah…",
+   "opts": [
+    "Semua tamu adalah ASN",
+    "Sebagian tamu adalah ASN",
+    "Tidak ada tamu yang ASN",
+    "Semua ASN adalah tamu",
+    "Tidak ada ASN yang netral"
+   ],
+   "a": 2,
+   "why": [
+    "**Proses:** ASN berada di dalam kelompok wajib netral; tamu terpisah dari kelompok itu → tamu terpisah dari ASN.",
+    "**Cara cepat:** kontraposisi: Semua A adalah B; tidak ada C yang B → tidak ada C yang A."
+   ]
+  },
+  {
+   "topik": "Penalaran induktif",
+   "q": "Jumlah pengunjung perpustakaan per bulan: Januari 120, Februari 135, Maret 150, April 165. Perkiraan yang paling berpeluang benar untuk Mei adalah…",
+   "opts": [
+    "150",
+    "170",
+    "180",
+    "200",
+    "210"
+   ],
+   "a": 2,
+   "why": [
+    "**Proses:** kenaikan tetap 15 tiap bulan → 165 + 15 = 180.",
+    "**Cara cepat:** hitung selisih; tren aritmetika."
+   ]
+  },
+  {
+   "topik": "Penalaran induktif",
+   "q": "Dalam tiga bulan terakhir, setiap toko memberi diskon akhir pekan, penjualan naik sekitar 30%. Bulan ini toko kembali memberi diskon akhir pekan. Pernyataan yang paling berpeluang benar adalah…",
+   "opts": [
+    "Penjualan pasti naik tepat 30%",
+    "Penjualan kemungkinan naik",
+    "Penjualan pasti tidak berubah",
+    "Penjualan akan turun",
+    "Diskon tidak berpengaruh sama sekali"
+   ],
+   "a": 1,
+   "why": [
+    "**Proses:** pola dari tiga kasus mendukung kemungkinan kenaikan, tetapi bukan kepastian atau angka tepat.",
+    "**Cara cepat:** buang opsi dengan kata mutlak (pasti, tepat, sama sekali)."
+   ]
+  },
+  {
+   "topik": "Analitis (urutan)",
+   "q": "Lima orang A, B, C, D, E mengantre. A di depan B. C tepat di belakang B. D di depan A. E paling belakang. Orang yang berada di posisi tengah (ke-3) adalah…",
+   "opts": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "a": 1,
+   "why": [
+    "**Proses:** rantai D – A – B – C lalu E → D, A, B, C, E; posisi ke-3 adalah B.",
+    "**Cara cepat:** gambar lima kotak, isi E di kotak ke-5, lalu rantai D–A–B–C."
+   ]
+  },
+  {
+   "topik": "Analitis (jadwal)",
+   "q": "Tugas X, Y, Z dikerjakan Senin sampai Rabu, satu per hari. X tidak Senin. Y sebelum X. Z tidak Rabu. Pernyataan yang pasti benar adalah…",
+   "opts": [
+    "Y dikerjakan Selasa",
+    "Z dikerjakan Senin",
+    "X dikerjakan Rabu",
+    "Z dikerjakan Selasa",
+    "Y dikerjakan Senin"
+   ],
+   "a": 2,
+   "why": [
+    "**Proses:** dua susunan mungkin: Y, Z, X atau Z, Y, X. X berada di Rabu pada keduanya.",
+    "**Cara cepat:** untuk “pasti benar”, bandingkan semua susunan yang lolos syarat."
+   ]
+  },
+  {
+   "topik": "Figural serial",
+   "q": "Selesaikan Soal 1 pada Bab 8.2 (titik bergerak searah jarum jam dengan isi bergantian).",
+   "opts": null,
+   "a": 2,
+   "why": [
+    "**Proses:** posisi → kiri bawah; isi → kosong → opsi C.",
+    "**Cara cepat:** lacak posisi dan isi secara terpisah."
+   ]
+  },
+  {
+   "topik": "Figural analogi",
+   "q": "Selesaikan Soal 2 pada Bab 8.3 (segitiga diputar 180°).",
+   "opts": null,
+   "a": 1,
+   "why": [
+    "**Proses:** hubungan A → B = putar 180°; ▶ hijau menjadi ◀ hijau → opsi B.",
+    "**Cara cepat:** periksa warna sesudah rotasi."
+   ]
+  },
+  {
+   "topik": "Figural matriks",
+   "q": "Selesaikan Soal 3 pada Bab 8.4 (matriks bentuk dan warna).",
+   "opts": null,
+   "a": 2,
+   "why": [
+    "**Proses:** bentuk yang belum ada pada baris 3 dan kolom 3 adalah persegi; baris 3 berwarna oranye → persegi oranye → opsi C.",
+    "**Cara cepat:** satu fitur demi satu fitur lalu eliminasi."
+   ]
+  }
+ ],
+ "tkp": [
+  {
+   "topik": "Pelayanan publik",
+   "stem": "Aplikasi layanan sedang gangguan dan antrean warga memanjang. Sikap Anda…",
+   "opts": [
+    [
+     "Meminta warga menunggu tanpa memberi informasi apa pun",
+     2
+    ],
+    [
+     "Menjelaskan gangguan kepada warga, menawarkan layanan manual sementara sesuai prosedur, dan melaporkan gangguan ke tim teknis",
+     5
+    ],
+    [
+     "Menyarankan warga datang besok",
+     3
+    ],
+    [
+     "Menjelaskan gangguan dan meminta warga menunggu sampai pulih",
+     4
+    ],
+    [
+     "Mengatakan itu urusan bagian teknis, bukan urusan Anda",
+     1
+    ]
+   ],
+   "why": "Skor 5 memenuhi PIKAT: prosedur (layanan manual), komunikasi, dan tindak lanjut (lapor tim teknis). Skor 4 menjelaskan tetapi tanpa solusi."
+  },
+  {
+   "topik": "Pelayanan publik",
+   "stem": "Seorang warga membentak Anda karena proses berkas lambat. Sikap Anda…",
+   "opts": [
+    [
+     "Membalas dengan nada tinggi agar ia sadar",
+     1
+    ],
+    [
+     "Mendengarkan, meminta maaf atas ketidaknyamanan, menjelaskan kendala, dan menawarkan solusi serta perkiraan waktu",
+     5
+    ],
+    [
+     "Meminta rekan lain menghadapi warga tersebut",
+     2
+    ],
+    [
+     "Mendengarkan lalu menjelaskan prosedur saja",
+     4
+    ],
+    [
+     "Mengabaikan sampai warga tenang",
+     3
+    ]
+   ],
+   "why": "Ramah dan solutif menurunkan emosi warga. Menjelaskan prosedur saja (4) belum menawarkan solusi."
+  },
+  {
+   "topik": "Pelayanan publik",
+   "stem": "Seorang warga lansia kesulitan mengisi formulir daring. Sikap Anda…",
+   "opts": [
+    [
+     "Menyuruh anaknya saja yang mengurus",
+     2
+    ],
+    [
+     "Membantu mengisi dengan sabar sambil menjelaskan langkahnya dan memastikan data benar",
+     5
+    ],
+    [
+     "Mengarahkan ke loket lain",
+     3
+    ],
+    [
+     "Memberi tahu bahwa semua pengguna harus mengisi sendiri",
+     1
+    ],
+    [
+     "Membantu mengisi sampai selesai tanpa menjelaskan",
+     4
+    ]
+   ],
+   "why": "Pelayanan inklusif: membantu sambil mengedukasi. Membantu tanpa menjelaskan (4) tidak membangun kemandirian."
+  },
+  {
+   "topik": "Pelayanan publik",
+   "stem": "Seorang warga menawarkan uang tambahan agar berkasnya diproses lebih cepat. Sikap Anda…",
+   "opts": [
+    [
+     "Menerima karena diberikan sukarela",
+     1
+    ],
+    [
+     "Menolak, menjelaskan bahwa layanan tidak dipungut biaya di luar ketentuan, dan memproses sesuai antrean",
+     5
+    ],
+    [
+     "Menolak dan menyuruhnya pergi",
+     3
+    ],
+    [
+     "Menolak sambil menjelaskan tarif resmi",
+     4
+    ],
+    [
+     "Diam dan memproses saja tanpa menerima uang",
+     2
+    ]
+   ],
+   "why": "Menerima uang adalah pelanggaran. Skor 5 menolak sopan, menjelaskan aturan, dan tetap melayani sesuai antrean."
+  },
+  {
+   "topik": "Pelayanan publik",
+   "stem": "Warga menanyakan hal di luar kewenangan unit Anda. Sikap Anda…",
+   "opts": [
+    [
+     "Mengatakan tidak tahu",
+     1
+    ],
+    [
+     "Mengarahkan ke unit berwenang disertai informasi lokasi/kontak, dan membantu menghubungkan bila memungkinkan",
+     5
+    ],
+    [
+     "Menyuruh bertanya ke petugas lain",
+     3
+    ],
+    [
+     "Memberi informasi lokasi unit yang berwenang",
+     4
+    ],
+    [
+     "Menjawab menurut perkiraan Anda agar warga tidak bingung",
+     2
+    ]
+   ],
+   "why": "Informasi asal-asalan (2) berisiko menyesatkan. Skor 5 mengarahkan dengan jelas dan membantu."
+  },
+  {
+   "topik": "Pelayanan publik",
+   "stem": "Menjelang jam tutup masih ada tiga warga yang sudah mengantre. Sikap Anda…",
+   "opts": [
+    [
+     "Menutup loket tepat waktu",
+     1
+    ],
+    [
+     "Melayani semua warga yang sudah antre sesuai prosedur dan memberi informasi jam layanan esok bagi yang datang terlambat",
+     5
+    ],
+    [
+     "Melayani satu orang saja lalu menutup",
+     2
+    ],
+    [
+     "Melayani semua yang sudah antre",
+     4
+    ],
+    [
+     "Meminta warga kembali besok",
+     3
+    ]
+   ],
+   "why": "Warga yang sudah mengantre berhak dilayani. Skor 5 menambah informasi bagi warga berikutnya."
+  },
+  {
+   "topik": "Pelayanan publik",
+   "stem": "Seorang warga memasukkan saran perbaikan layanan melalui kotak saran. Sikap Anda…",
+   "opts": [
+    [
+     "Mengabaikan",
+     1
+    ],
+    [
+     "Mencatat, membahasnya dengan tim, menindaklanjuti perbaikan, dan menyampaikan hasil kepada pemberi saran bila memungkinkan",
+     5
+    ],
+    [
+     "Meneruskan ke atasan tanpa catatan",
+     3
+    ],
+    [
+     "Mencatat dan membahas di rapat",
+     4
+    ],
+    [
+     "Membaca lalu menyimpan",
+     2
+    ]
+   ],
+   "why": "Perbaikan berkelanjutan memerlukan tindak lanjut dan umpan balik, bukan sekadar mencatat."
+  },
+  {
+   "topik": "Jejaring kerja",
+   "stem": "Unit lain lambat memberi data yang Anda butuhkan untuk proyek bersama. Sikap Anda…",
+   "opts": [
+    [
+     "Menunggu tanpa menghubungi",
+     2
+    ],
+    [
+     "Mengerjakan sendiri dengan asumsi",
+     1
+    ],
+    [
+     "Mengirim pengingat dan melapor ke atasan tanpa berkomunikasi dengan unit itu",
+     3
+    ],
+    [
+     "Menghubungi PIC unit itu, menanyakan kendala, menawarkan bantuan, dan menyepakati tenggat bersama",
+     5
+    ],
+    [
+     "Menghubungi PIC dan meminta data segera",
+     4
+    ]
+   ],
+   "why": "Komunikasi langsung, bantuan, dan kesepakatan tenggat memenuhi PIKAT (Inisiatif, Kolaborasi, Tindak lanjut)."
+  },
+  {
+   "topik": "Jejaring kerja",
+   "stem": "Anda ditawari kolaborasi lintas instansi yang bermanfaat tetapi menambah beban kerja. Sikap Anda…",
+   "opts": [
+    [
+     "Menolak agar beban tidak bertambah",
+     1
+    ],
+    [
+     "Menerima tanpa koordinasi dengan atasan",
+     2
+    ],
+    [
+     "Mendiskusikan dengan atasan, memetakan manfaat dan pembagian peran, lalu menyetujui sesuai kewenangan",
+     5
+    ],
+    [
+     "Menyerahkan keputusan ke atasan tanpa masukan",
+     3
+    ],
+    [
+     "Menerima dengan syarat tugas dibagi rata",
+     4
+    ]
+   ],
+   "why": "Skor 5 menimbang manfaat, berkoordinasi, dan memperhatikan kewenangan."
+  },
+  {
+   "topik": "Jejaring kerja",
+   "stem": "Dua rekan satu tim berselisih sehingga pekerjaan terhambat. Sikap Anda…",
+   "opts": [
+    [
+     "Membiarkan",
+     1
+    ],
+    [
+     "Memihak rekan yang lebih dekat",
+     2
+    ],
+    [
+     "Melapor ke atasan tanpa mencoba memfasilitasi",
+     3
+    ],
+    [
+     "Mengajak keduanya berdialog, memfasilitasi mencari titik temu yang berfokus pada tujuan tim, dan melibatkan atasan bila belum selesai",
+     5
+    ],
+    [
+     "Menyarankan keduanya menyelesaikan sendiri",
+     4
+    ]
+   ],
+   "why": "Menjadi penengah yang adil dan berfokus pada tujuan adalah sikap harmonis dan kolaboratif."
+  },
+  {
+   "topik": "Jejaring kerja",
+   "stem": "Dalam rapat lintas unit, satu orang mendominasi pembicaraan padahal Anda punya ide penting. Sikap Anda…",
+   "opts": [
+    [
+     "Diam saja",
+     2
+    ],
+    [
+     "Menyampaikan ide dengan sopan pada waktu yang tepat dan mendengarkan masukan lain",
+     5
+    ],
+    [
+     "Memotong pembicaraan agar ide didengar",
+     1
+    ],
+    [
+     "Menyampaikan ide lewat pesan setelah rapat",
+     4
+    ],
+    [
+     "Mencatat dan menyampaikan ke atasan saja",
+     3
+    ]
+   ],
+   "why": "Berkontribusi aktif dengan sopan menunjukkan kolaborasi."
+  },
+  {
+   "topik": "Jejaring kerja",
+   "stem": "Seorang rekan baru kesulitan beradaptasi di unit Anda. Sikap Anda…",
+   "opts": [
+    [
+     "Membiarkan agar belajar sendiri",
+     1
+    ],
+    [
+     "Mengenalkan ke tim, menjadi pendamping, dan memberi panduan kerja",
+     5
+    ],
+    [
+     "Menyuruh bertanya ke atasan",
+     2
+    ],
+    [
+     "Membantu bila diminta",
+     3
+    ],
+    [
+     "Membantu menjelaskan tugas pekerjaannya",
+     4
+    ]
+   ],
+   "why": "Pendampingan proaktif memperkuat tim dan mempercepat adaptasi."
+  },
+  {
+   "topik": "Jejaring kerja",
+   "stem": "Atasan memuji keberhasilan proyek hanya atas nama Anda padahal tim berkontribusi. Sikap Anda…",
+   "opts": [
+    [
+     "Menerima pujian itu",
+     1
+    ],
+    [
+     "Menyampaikan terima kasih dan menyebut kontribusi anggota tim secara terbuka",
+     5
+    ],
+    [
+     "Diam saja agar tidak canggung",
+     2
+    ],
+    [
+     "Berterima kasih kepada tim secara pribadi",
+     4
+    ],
+    [
+     "Menyampaikan bahwa pujian tidak perlu",
+     3
+    ]
+   ],
+   "why": "Berbagi kredit secara terbuka memperkuat kepercayaan dan kolaborasi."
+  },
+  {
+   "topik": "Sosial budaya",
+   "stem": "Seorang rekan yang berbeda keyakinan meminta izin beribadah saat rapat berlangsung. Sikap Anda…",
+   "opts": [
+    [
+     "Menolak karena rapat sedang berjalan",
+     1
+    ],
+    [
+     "Menyarankan beribadah setelah rapat tanpa mendengar alasannya",
+     2
+    ],
+    [
+     "Mengizinkan dan mengusulkan jeda singkat agar semua peserta dapat beribadah tepat waktu",
+     5
+    ],
+    [
+     "Mengizinkan ia keluar sebentar",
+     4
+    ],
+    [
+     "Membiarkan tanpa keputusan",
+     3
+    ]
+   ],
+   "why": "Menghargai ibadah dan merancang solusi yang inklusif bagi semua peserta."
+  },
+  {
+   "topik": "Sosial budaya",
+   "stem": "Anda ditempatkan di daerah dengan adat yang berbeda dan ada kebiasaan lokal yang belum Anda pahami. Sikap Anda…",
+   "opts": [
+    [
+     "Menolak mengikuti karena tidak biasa",
+     1
+    ],
+    [
+     "Mengamati, bertanya kepada tokoh atau rekan setempat, dan menyesuaikan diri sepanjang tidak melanggar aturan",
+     5
+    ],
+    [
+     "Menjalankan cara sendiri",
+     2
+    ],
+    [
+     "Menyesuaikan sedikit seperlunya",
+     3
+    ],
+    [
+     "Mengikuti kebiasaan yang terlihat tanpa bertanya",
+     4
+    ]
+   ],
+   "why": "Bertanya dan beradaptasi menunjukkan penghargaan, sedangkan mengikuti tanpa memahami (4) berisiko keliru."
+  },
+  {
+   "topik": "Sosial budaya",
+   "stem": "Seorang rekan membuat candaan yang merendahkan suku tertentu di ruang kerja. Sikap Anda…",
+   "opts": [
+    [
+     "Ikut tertawa",
+     1
+    ],
+    [
+     "Menegur dengan sopan bahwa candaan itu dapat menyinggung dan mengajak menjaga ucapan",
+     5
+    ],
+    [
+     "Diam saja",
+     2
+    ],
+    [
+     "Pindah tempat duduk",
+     3
+    ],
+    [
+     "Menegur singkat “jangan begitu”",
+     4
+    ]
+   ],
+   "why": "Teguran santun disertai alasan mendidik tanpa mempermalukan."
+  },
+  {
+   "topik": "Sosial budaya",
+   "stem": "Tim baru Anda beranggotakan rekan dari beragam latar dan terdapat perbedaan kebiasaan kerja. Sikap Anda…",
+   "opts": [
+    [
+     "Bekerja dengan kelompok yang sesuku saja",
+     1
+    ],
+    [
+     "Menghindari diskusi tentang perbedaan",
+     2
+    ],
+    [
+     "Menyesuaikan diri seperlunya",
+     3
+    ],
+    [
+     "Belajar memahami kebiasaan rekan dan mencari titik temu",
+     4
+    ],
+    [
+     "Mengajak tim menyepakati aturan kerja bersama yang menghargai semua latar belakang",
+     5
+    ]
+   ],
+   "why": "Aturan kerja bersama yang inklusif memberi solusi sistemik, melampaui adaptasi pribadi (4)."
+  },
+  {
+   "topik": "Sosial budaya",
+   "stem": "Seorang rekan penyandang disabilitas di kantor kesulitan mengakses ruang rapat. Sikap Anda…",
+   "opts": [
+    [
+     "Menganggap itu bukan urusan Anda",
+     1
+    ],
+    [
+     "Menawarkan bantuan sesuai kebutuhan yang ia sampaikan dan mengusulkan perbaikan aksesibilitas kepada pihak berwenang",
+     5
+    ],
+    [
+     "Membantu tanpa bertanya apa yang ia butuhkan",
+     3
+    ],
+    [
+     "Membantu bila ia meminta",
+     4
+    ],
+    [
+     "Menyuruhnya meminta bantuan petugas",
+     2
+    ]
+   ],
+   "why": "Bertanya kebutuhan menghormati otonomi, dan mengusulkan perbaikan memberi manfaat jangka panjang."
+  },
+  {
+   "topik": "Sosial budaya",
+   "stem": "Kantor mengadakan perayaan hari besar agama tertentu dan rekan beragama lain ragu hadir. Sikap Anda…",
+   "opts": [
+    [
+     "Mengabaikan",
+     2
+    ],
+    [
+     "Memastikan acara bersifat inklusif, menyapa rekan tersebut, dan menegaskan kehadiran bersifat sukarela serta menghargai pilihannya",
+     5
+    ],
+    [
+     "Mewajibkan hadir demi kekompakan",
+     1
+    ],
+    [
+     "Mengajak hadir dengan ramah",
+     4
+    ],
+    [
+     "Membiarkan ia memutuskan sendiri tanpa menyapa",
+     3
+    ]
+   ],
+   "why": "Inklusivitas berarti tidak memaksa sekaligus menunjukkan penghargaan aktif."
+  },
+  {
+   "topik": "Adaptasi TIK",
+   "stem": "Anda menerima email yang tampak resmi tetapi meminta kata sandi sistem kantor. Sikap Anda…",
+   "opts": [
+    [
+     "Mengabaikan",
+     2
+    ],
+    [
+     "Memberikan kata sandi",
+     1
+    ],
+    [
+     "Meneruskan ke rekan untuk dimintai pendapat",
+     3
+    ],
+    [
+     "Tidak membalas dan menghapusnya",
+     4
+    ],
+    [
+     "Tidak mengklik tautan, melaporkan ke tim keamanan informasi, dan mengingatkan rekan agar waspada",
+     5
+    ]
+   ],
+   "why": "Melaporkan dan memperingatkan rekan memenuhi tindak lanjut dan manfaat luas."
+  },
+  {
+   "topik": "Adaptasi TIK",
+   "stem": "Atasan meminta Anda menyusun laporan memakai aplikasi baru dalam dua hari. Sikap Anda…",
+   "opts": [
+    [
+     "Menolak karena belum bisa",
+     1
+    ],
+    [
+     "Meminta waktu seminggu",
+     2
+    ],
+    [
+     "Meminta rekan mengerjakan",
+     3
+    ],
+    [
+     "Mempelajari tutorial, mencoba, dan bertanya bila kesulitan",
+     4
+    ],
+    [
+     "Segera mempelajari aplikasi, membuat draf, meminta umpan balik, dan menyusun panduan singkat untuk rekan",
+     5
+    ]
+   ],
+   "why": "Adaptif dan berbagi manfaat: skor 5 menambahkan umpan balik dan panduan bagi rekan."
+  },
+  {
+   "topik": "Adaptasi TIK",
+   "stem": "Anda ingin memakai AI untuk membantu menyusun draf dokumen dinas. Sikap Anda…",
+   "opts": [
+    [
+     "Menyalin hasil AI langsung tanpa membaca",
+     1
+    ],
+    [
+     "Memasukkan seluruh data rahasia ke AI agar hasil akurat",
+     2
+    ],
+    [
+     "Memakai AI untuk draf, memeriksa isi dan faktanya, tanpa memasukkan data rahasia, lalu bertanggung jawab atas hasil akhir",
+     5
+    ],
+    [
+     "Menghindari AI sama sekali",
+     3
+    ],
+    [
+     "Memakai AI untuk draf dan memeriksa tata bahasanya",
+     4
+    ]
+   ],
+   "why": "Bijak dan etis: verifikasi, jaga kerahasiaan, dan akuntabel. Menghindari AI (3) bukan adaptasi."
+  },
+  {
+   "topik": "Adaptasi TIK",
+   "stem": "Anda menerima pesan berantai tentang kebijakan pemerintah yang belum terverifikasi. Sikap Anda…",
+   "opts": [
+    [
+     "Meneruskan ke semua grup",
+     1
+    ],
+    [
+     "Mengabaikan",
+     2
+    ],
+    [
+     "Memeriksa sumber resmi, tidak menyebarkan, dan meluruskan di grup bila terbukti keliru",
+     5
+    ],
+    [
+     "Bertanya ke rekan apakah benar",
+     3
+    ],
+    [
+     "Tidak menyebarkan dan menghapus pesan",
+     4
+    ]
+   ],
+   "why": "Verifikasi dan literasi digital; meluruskan hoaks memberi manfaat luas."
+  },
+  {
+   "topik": "Adaptasi TIK",
+   "stem": "Rekan senior kesulitan memakai sistem absensi digital baru. Sikap Anda…",
+   "opts": [
+    [
+     "Menertawakan",
+     1
+    ],
+    [
+     "Membantu langkah demi langkah dengan sabar dan membagikan panduan sederhana",
+     5
+    ],
+    [
+     "Menyuruh membaca panduan",
+     3
+    ],
+    [
+     "Membantu sekali lalu pergi",
+     4
+    ],
+    [
+     "Membiarkan",
+     2
+    ]
+   ],
+   "why": "Harmonis dan kolaboratif: membantu sekaligus menyediakan panduan."
+  },
+  {
+   "topik": "Adaptasi TIK",
+   "stem": "Perangkat kerja Anda memuat data warga dan Anda ingin bekerja di kafe dengan Wi-Fi publik. Sikap Anda…",
+   "opts": [
+    [
+     "Membuka data seperti biasa di Wi-Fi publik",
+     1
+    ],
+    [
+     "Memakai jaringan resmi/VPN kantor atau data seluler pribadi dan menjaga layar dari pandangan orang lain",
+     5
+    ],
+    [
+     "Memakai Wi-Fi publik tetapi tidak membuka data sensitif",
+     3
+    ],
+    [
+     "Bekerja di kafe dengan layar diperkecil",
+     2
+    ],
+    [
+     "Menunda pekerjaan hingga kembali ke kantor",
+     4
+    ]
+   ],
+   "why": "Keamanan data dijaga tanpa menghentikan produktivitas."
+  },
+  {
+   "topik": "Adaptasi TIK",
+   "stem": "Anda menemukan kesalahan data pada sistem kantor yang bukan Anda kelola. Sikap Anda…",
+   "opts": [
+    [
+     "Membiarkan karena bukan tugas Anda",
+     1
+    ],
+    [
+     "Melaporkan ke pengelola sistem dengan bukti dan menindaklanjuti sampai diperbaiki",
+     5
+    ],
+    [
+     "Memperbaiki sendiri tanpa izin",
+     2
+    ],
+    [
+     "Melaporkan ke pengelola sistem",
+     4
+    ],
+    [
+     "Memberi tahu rekan lain",
+     3
+    ]
+   ],
+   "why": "Bertindak sesuai kewenangan dan menindaklanjuti sampai tuntas."
+  },
+  {
+   "topik": "Profesionalisme",
+   "stem": "Anda menemukan kesalahan pada laporan yang sudah Anda kirim. Sikap Anda…",
+   "opts": [
+    [
+     "Membiarkan karena belum ada yang menyadari",
+     1
+    ],
+    [
+     "Menunggu ada yang bertanya",
+     2
+    ],
+    [
+     "Memperbaiki diam-diam dan mengirim ulang tanpa memberi tahu",
+     3
+    ],
+    [
+     "Memberi tahu atasan dan penerima, mengirim revisi, serta menelusuri penyebab agar tidak terulang",
+     5
+    ],
+    [
+     "Memperbaiki dan mengirim revisi dengan memberi tahu penerima",
+     4
+    ]
+   ],
+   "why": "Akuntabel: pengakuan, perbaikan, dan pencegahan (PIKAT: Akuntabel dan Tindak lanjut)."
+  },
+  {
+   "topik": "Profesionalisme",
+   "stem": "Dua tugas penting memiliki tenggat yang sama. Sikap Anda…",
+   "opts": [
+    [
+     "Mengerjakan yang paling disukai",
+     2
+    ],
+    [
+     "Mengeluh dan menunda keduanya",
+     1
+    ],
+    [
+     "Mengerjakan berurutan tanpa menyampaikan kendala",
+     3
+    ],
+    [
+     "Memprioritaskan berdasarkan urgensi dan dampak lalu mengerjakan",
+     4
+    ],
+    [
+     "Memprioritaskan berdasarkan urgensi dan dampak, mengomunikasikan jadwal kepada atasan, dan meminta bantuan bila perlu",
+     5
+    ]
+   ],
+   "why": "Skor 5 menambahkan komunikasi dan antisipasi risiko pada prioritas yang tepat."
+  },
+  {
+   "topik": "Profesionalisme",
+   "stem": "Atasan memberi instruksi yang bertentangan dengan aturan. Sikap Anda…",
+   "opts": [
+    [
+     "Melaksanakan karena itu instruksi atasan",
+     1
+    ],
+    [
+     "Menolak dengan sopan, menjelaskan dasar aturan, dan menawarkan alternatif yang sesuai",
+     5
+    ],
+    [
+     "Menolak tanpa penjelasan",
+     3
+    ],
+    [
+     "Melaksanakan lalu melaporkan setelah selesai",
+     2
+    ],
+    [
+     "Menjelaskan aturan lalu menunggu keputusan atasan",
+     4
+    ]
+   ],
+   "why": "Integritas dijaga tanpa merusak hubungan kerja; alternatif menunjukkan sikap solutif."
+  },
+  {
+   "topik": "Profesionalisme",
+   "stem": "Atasan mengkritik keras hasil kerja Anda. Sikap Anda…",
+   "opts": [
+    [
+     "Membantah",
+     1
+    ],
+    [
+     "Diam dan merasa kecewa",
+     2
+    ],
+    [
+     "Menerima, meminta penjelasan, memperbaiki, dan meminta umpan balik lanjutan",
+     5
+    ],
+    [
+     "Menerima lalu memperbaiki",
+     4
+    ],
+    [
+     "Menerima tetapi menyalahkan keadaan",
+     3
+    ]
+   ],
+   "why": "Terbuka pada kritik dan berorientasi perbaikan berkelanjutan."
+  },
+  {
+   "topik": "Profesionalisme",
+   "stem": "Beban kerja Anda bertambah karena rekan sedang cuti. Sikap Anda…",
+   "opts": [
+    [
+     "Mengeluh",
+     1
+    ],
+    [
+     "Memetakan prioritas, menyampaikan ke atasan bila perlu penyesuaian, dan menyelesaikan tugas penting",
+     5
+    ],
+    [
+     "Mengerjakan semuanya tanpa menyampaikan kendala",
+     3
+    ],
+    [
+     "Menolak tugas tambahan",
+     2
+    ],
+    [
+     "Mengerjakan sebisanya lalu melapor",
+     4
+    ]
+   ],
+   "why": "Komitmen disertai komunikasi realistis tentang kapasitas."
+  },
+  {
+   "topik": "Profesionalisme",
+   "stem": "Anda mengetahui informasi internal yang bersifat rahasia dan seorang teman menanyakannya. Sikap Anda…",
+   "opts": [
+    [
+     "Memberi tahu karena dia teman",
+     1
+    ],
+    [
+     "Menolak dengan sopan, menjelaskan bahwa itu rahasia jabatan, dan mengarahkan ke jalur resmi bila ia berhak",
+     5
+    ],
+    [
+     "Memberi tahu sebagian",
+     2
+    ],
+    [
+     "Menolak tanpa penjelasan",
+     4
+    ],
+    [
+     "Mengalihkan topik",
+     3
+    ]
+   ],
+   "why": "Menjaga rahasia jabatan sambil tetap membantu melalui jalur yang benar."
+  },
+  {
+   "topik": "Profesionalisme",
+   "stem": "Anda mendapat kesempatan mengikuti pelatihan di luar jam kerja yang relevan dengan tugas. Sikap Anda…",
+   "opts": [
+    [
+     "Menolak karena mengganggu waktu pribadi",
+     2
+    ],
+    [
+     "Mengikuti, lalu membagikan ilmu kepada rekan dan menerapkannya dalam pekerjaan",
+     5
+    ],
+    [
+     "Mengikuti seperlunya",
+     3
+    ],
+    [
+     "Mengikuti dan menerapkannya",
+     4
+    ],
+    [
+     "Menyerahkan kesempatan kepada rekan",
+     1
+    ]
+   ],
+   "why": "Kompeten dan berbagi: manfaat bagi organisasi lebih luas pada skor 5."
+  },
+  {
+   "topik": "Profesionalisme",
+   "stem": "Pekerjaan Anda sudah selesai, tetapi hasilnya belum sesuai standar. Sikap Anda…",
+   "opts": [
+    [
+     "Menyerahkan karena waktu habis",
+     1
+    ],
+    [
+     "Menyerahkan dengan menyampaikan kekurangannya",
+     3
+    ],
+    [
+     "Memperbaiki sampai sesuai standar dan menginformasikan bila perlu waktu tambahan",
+     5
+    ],
+    [
+     "Memperbaiki sebisanya",
+     4
+    ],
+    [
+     "Menunggu penilaian atasan",
+     2
+    ]
+   ],
+   "why": "Komitmen pada kualitas dan komunikasi terbuka tentang waktu."
+  },
+  {
+   "topik": "Anti radikalisme",
+   "stem": "Di grup pesan beredar ujaran yang mengajak membenci kelompok tertentu. Sikap Anda…",
+   "opts": [
+    [
+     "Ikut membagikannya",
+     1
+    ],
+    [
+     "Mengabaikan",
+     2
+    ],
+    [
+     "Keluar grup tanpa berkata apa pun",
+     3
+    ],
+    [
+     "Menegur dengan sopan dan mengajak bersikap toleran",
+     4
+    ],
+    [
+     "Tidak menyebarkan, menegur dengan santun, meluruskan dengan informasi benar, dan melaporkan konten ke admin atau pihak berwenang bila memicu kebencian",
+     5
+    ]
+   ],
+   "why": "Skor 5 mencakup teguran, edukasi, dan pelaporan; skor 4 belum memuat tindak lanjut."
+  },
+  {
+   "topik": "Anti radikalisme",
+   "stem": "Seorang rekan sering mengajak membenci pemerintah dan menyatakan Pancasila bertentangan dengan keyakinannya. Sikap Anda…",
+   "opts": [
+    [
+     "Ikut mendukung",
+     1
+    ],
+    [
+     "Menghindari rekan tersebut",
+     2
+    ],
+    [
+     "Menjelaskan pandangan Anda tentang Pancasila dan mengajak berdialog dengan hormat, lalu melaporkan ke pihak berwenang bila ada ajakan kekerasan",
+     5
+    ],
+    [
+     "Berdebat keras",
+     3
+    ],
+    [
+     "Menjelaskan pandangan Anda lalu menghentikan percakapan",
+     4
+    ]
+   ],
+   "why": "Dialog menghormati lawan bicara, disertai langkah pelaporan bila ada unsur kekerasan."
+  },
+  {
+   "topik": "Anti radikalisme",
+   "stem": "Anda menemukan tulisan daring yang berisi ajakan kekerasan atas nama keyakinan. Sikap Anda…",
+   "opts": [
+    [
+     "Membagikannya agar orang waspada",
+     2
+    ],
+    [
+     "Menyukai tulisan itu",
+     1
+    ],
+    [
+     "Mengabaikan",
+     3
+    ],
+    [
+     "Tidak menyebarkan dan melaporkannya ke platform atau pihak berwenang",
+     5
+    ],
+    [
+     "Tidak menyebarkan dan menghapusnya",
+     4
+    ]
+   ],
+   "why": "Melaporkan menghentikan penyebaran lebih luas; membagikan (2) tetap menyebarkan konten berbahaya."
+  },
+  {
+   "topik": "Anti radikalisme",
+   "stem": "Tetangga baru yang berbeda keyakinan dikucilkan sebagian warga. Sikap Anda…",
+   "opts": [
+    [
+     "Ikut mengucilkan",
+     1
+    ],
+    [
+     "Mengabaikan",
+     2
+    ],
+    [
+     "Menyapa ramah, mengajak ikut kegiatan warga, dan mengingatkan warga tentang nilai kerukunan",
+     5
+    ],
+    [
+     "Menyapa dengan ramah",
+     4
+    ],
+    [
+     "Menjaga jarak agar tidak ada masalah",
+     3
+    ]
+   ],
+   "why": "Merangkul sekaligus mengedukasi lingkungan sesuai Bhinneka Tunggal Ika."
+  },
+  {
+   "topik": "Anti radikalisme",
+   "stem": "Seorang teman mengajak Anda bergabung dengan kelompok eksklusif yang menolak semua pemerintahan dan mengajarkan kebencian. Sikap Anda…",
+   "opts": [
+    [
+     "Bergabung untuk mengetahui isinya",
+     2
+    ],
+    [
+     "Menerima agar tidak menyinggung",
+     1
+    ],
+    [
+     "Menolak dengan sopan dan menjelaskan alasan, lalu melaporkan bila terdapat indikasi kekerasan",
+     5
+    ],
+    [
+     "Menolak dengan sopan",
+     4
+    ],
+    [
+     "Menolak dengan marah",
+     3
+    ]
+   ],
+   "why": "Menolak sopan, edukatif, dan responsif terhadap potensi bahaya."
+  },
+  {
+   "topik": "Anti radikalisme",
+   "stem": "Dalam diskusi, seorang rekan mendukung pemaksaan kehendak atas keyakinan pada kelompok lain. Sikap Anda…",
+   "opts": [
+    [
+     "Menyetujui",
+     1
+    ],
+    [
+     "Diam",
+     2
+    ],
+    [
+     "Menyampaikan bahwa pemaksaan bertentangan dengan Pancasila dan hukum serta mengajak menghormati perbedaan",
+     5
+    ],
+    [
+     "Menyampaikan tidak setuju",
+     4
+    ],
+    [
+     "Mengubah topik",
+     3
+    ]
+   ],
+   "why": "Menolak pemaksaan dengan dasar nilai bangsa dan hukum, disertai ajakan menghormati perbedaan."
+  }
+ ]
+}

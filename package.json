@@ -1,0 +1,13 @@
+{
+  "name": "cpns-quiz",
+  "version": "1.0.0",
+  "description": "Platform latihan SKD CPNS 2026 per topik dengan evaluasi subtopik",
+  "private": true,
+  "scripts": {
+    "test": "node tests/engine.test.js && node tests/gen.test.js",
+    "test:ui": "node tests/ui.test.js",
+    "build:bank": "cd tools && node build-bank.js",
+    "serve": "python3 -m http.server 8000"
+  },
+  "devDependencies": { "jsdom": "^26.0.0" }
+}
